@@ -10,7 +10,7 @@ export default function Home() {
       {/* 3D Background */}
       <BackgroundCanvas />
 
-      <div className="relative mx-auto max-w-6xl px-6 py-28 sm:py-44 text-center w-full">
+      <div className="relative z-10 mx-auto max-w-6xl px-6 py-28 sm:py-44 text-center w-full">
         <motion.div
           initial={{ opacity: 0, y: 28 }}
           animate={{ opacity: 1, y: 0 }}
